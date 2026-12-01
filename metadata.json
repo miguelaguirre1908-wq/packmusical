@@ -1,0 +1,6 @@
+{
+  "name": "MegaPack Musical 2TB",
+  "description": "Colección discográfica de más de 2 TB con +700.000 músicas MP3, FLAC, WAV, videoclips MP4, karaokes y librerías DJ con entrega inmediata por Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
