@@ -3,6 +3,7 @@ import {CatalogExplorer} from './components/CatalogExplorer';
 import {ColombiaNavidadSection} from './components/ColombiaNavidadSection';
 import {FinalCtaFooter} from './components/FinalCtaFooter';
 import {HeroSection} from './components/HeroSection';
+import {LiveSalesCounter} from './components/LiveSalesCounter';
 import {Navbar} from './components/Navbar';
 import {PaymentModal} from './components/PaymentModal';
 import {SocialProofAndFaq} from './components/SocialProofAndFaq';
@@ -20,6 +21,7 @@ export default function App() {
 
       <main>
         <HeroSection onOpenPaymentModal={openPaymentModal} />
+        <LiveSalesCounter onOpenPaymentModal={openPaymentModal} />
         <CatalogExplorer onOpenPaymentModal={openPaymentModal} />
         <ColombiaNavidadSection onOpenPaymentModal={openPaymentModal} />
         <ValueAndGuarantees onOpenPaymentModal={openPaymentModal} />
